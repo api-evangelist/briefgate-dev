@@ -64,5 +64,158 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BriefGate is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://briefgate.dev/
+BriefGate provides a client intake platform for agencies, freelancers, and AI coding agents. It offers a branded link where clients can submit logos, copy, and login details. Users can create requests directly in the browser or via MCP/REST integrations, enabling agencies to collect and manage client information efficiently. The service emphasizes simplicity, no AI agent required for request creation, and seamless data retrieval for agency workflows.
+
+**Areas:** Company · ClientIntake · Agencies · Freelancers · AI · DataCollection
+
+## BriefGate on APIs.io
+
+Everything profiled for BriefGate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/briefgate-dev/](https://apis.io/providers/briefgate-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [BriefGate Account API](https://apis.io/apis/briefgate-dev/briefgate-dev-account-api/) — The Account API from BriefGate, for account.
+- [BriefGate Auth API](https://apis.io/apis/briefgate-dev/briefgate-dev-auth-api/) — The Auth API from BriefGate, for auth.
+- [BriefGate Billing API](https://apis.io/apis/briefgate-dev/briefgate-dev-billing-api/) — The Billing API from BriefGate, for billing.
+- [BriefGate Clients API](https://apis.io/apis/briefgate-dev/briefgate-dev-clients-api/) — The Clients API from BriefGate, for clients.
+- [BriefGate Folders API](https://apis.io/apis/briefgate-dev/briefgate-dev-folders-api/) — The Folders API from BriefGate, for folders.
+- [BriefGate Intakes API](https://apis.io/apis/briefgate-dev/briefgate-dev-intakes-api/) — The Intakes API from BriefGate, for intakes.
+- [BriefGate Keys API](https://apis.io/apis/briefgate-dev/briefgate-dev-keys-api/) — The Keys API from BriefGate, for keys.
+- [BriefGate Portal API](https://apis.io/apis/briefgate-dev/briefgate-dev-portal-api/) — The Portal API from BriefGate, for portal.
+- [BriefGate System API](https://apis.io/apis/briefgate-dev/briefgate-dev-system-api/) — The System API from BriefGate, for system.
+- [BriefGate Team API](https://apis.io/apis/briefgate-dev/briefgate-dev-team-api/) — The Team API from BriefGate, for team.
+- [BriefGate Templates API](https://apis.io/apis/briefgate-dev/briefgate-dev-templates-api/) — The Templates API from BriefGate, for templates.
+- [BriefGate Webhooks API](https://apis.io/apis/briefgate-dev/briefgate-dev-webhooks-api/) — The Webhooks API from BriefGate, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Briefgate Dev Webhooks](https://apis.io/asyncapis/briefgate-dev/briefgate-dev-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [BriefGate Agentic Access](https://apis.io/agentic-access/briefgate-dev/briefgate-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountSettings](https://apis.io/schemas/briefgate-dev/briefgate-dev-account-settings/)
+- [AddItems](https://apis.io/schemas/briefgate-dev/briefgate-dev-add-items/)
+- [CreateIntake](https://apis.io/schemas/briefgate-dev/briefgate-dev-create-intake/)
+- [CreateTemplate](https://apis.io/schemas/briefgate-dev/briefgate-dev-create-template/)
+- [PricingDocument](https://apis.io/schemas/briefgate-dev/briefgate-dev-pricing-document/)
+- [Signup](https://apis.io/schemas/briefgate-dev/briefgate-dev-signup/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Briefgate Dev Context](https://apis.io/jsonld/briefgate-dev/briefgate-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BriefGate API Rules](https://apis.io/rules/briefgate-dev/briefgate-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [BriefGate Authentication](https://apis.io/security/briefgate-dev/briefgate-dev-authentication/)
+- [BriefGate Domain Security](https://apis.io/security/briefgate-dev/briefgate-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [BriefGate Plans Pricing](https://apis.io/plans/briefgate-dev/briefgate-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://briefgate.dev/)
+- [Documentation](https://briefgate.dev/docs)
+- [Getting started](https://briefgate.dev/docs/quickstart)
+- [API reference](https://briefgate.dev/llms.txt)
+- [Terms of service](https://briefgate.dev/docs/terms)
+- [Privacy policy](https://briefgate.dev/docs/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.1** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 70.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 50.6 |
+
+**Agent readiness 59.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/briefgate-dev/](https://apis.io/providers/briefgate-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BriefGate: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/briefgate-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
